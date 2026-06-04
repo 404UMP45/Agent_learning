@@ -1,0 +1,22 @@
+[project]
+name = "simple-deep-research-agents"
+version = "0.2.0"
+description = "A synchronous multi-agent research-writing assistant skeleton."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "tavily-python>=0.7.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.7",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

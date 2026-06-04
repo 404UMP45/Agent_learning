@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.cache/
+
+# Virtual environments and local dependency installs
+.venv/
+venv/
+env/
+ENV/
+
+# Build, packaging, and coverage artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Runtime output
+reports/
+
+# IDE, OS, and local tool noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
